@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Euroflex | Premium Industrial Solutions</title>
+    <meta name="description" content="Euroflex provides high-performance flexible industrial hoses and technical solutions for global engineering requirements.">
+    
+    <!-- Resource Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Accessibility Trigger for Sticky Header -->
+    <div id="sticky-trigger" aria-hidden="true" style="position: absolute; top: 100vh;"></div>
+
+    <header class="header header--main" role="banner">
+        <div class="container nav">
+            <a href="/" class="logo" aria-label="Euroflex Home">
+                EUROFLEX
+            </a>
+            
+            <nav class="nav__desktop" aria-label="Primary Navigation">
+                <ul class="nav__list">
+                    <li><a href="#hero" class="nav__link">Home</a></li>
+                    <li><a href="#features" class="nav__link">Features</a></li>
+                    <li><a href="#specs" class="nav__link">Specifications</a></li>
+                    <li><a href="#faq" class="nav__link">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav__actions">
+                <a href="#contact" class="btn btn-primary btn-sm">Get a Quote</a>
+                <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sticky Header Implementation -->
+    <header class="header header--sticky" id="sticky-header" aria-hidden="true">
+        <div class="container nav">
+            <a href="/" class="logo">EUROFLEX</a>
+            <nav aria-label="Sticky Navigation">
+                <ul class="nav__list">
+                    <li><a href="#hero" class="nav__link">Home</a></li>
+                    <li><a href="#features" class="nav__link">Features</a></li>
+                    <li><a href="#specs" class="nav__link">Specifications</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary btn-sm">Get a Quote</a>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-labelledby="hero-heading">
+            <div class="container hero__grid">
+                <header class="hero__content" data-reveal>
+                    <p class="text-primary mb-sm" style="font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: var(--fs-xs);">
+                        Engineering Excellence
+                    </p>
+                    <h1 id="hero-heading">Built for Extreme <br><span class="text-primary">Industrial</span> Performance</h1>
+                    <p>High-pressure flexible hoses engineered with precision for the world's most demanding applications. Durable, versatile, and trusted by global industry leaders.</p>
+                    <div class="hero__actions">
+                        <a href="#specs" class="btn btn-primary">View Specifications</a>
+                        <a href="#features" class="btn btn-outline">Our Technology</a>
+                    </div>
+                </header>
+
+                <!-- Carousel Engine -->
+                <section class="carousel" aria-roledescription="carousel" aria-label="Product Showcase" data-reveal data-reveal-delay="200">
+                    <div class="carousel__stage">
+                        <div class="carousel__track" id="carousel-track">
+                            <div class="carousel__item" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                                <figure class="carousel__zoom">
+                                    <img src="hose1.png" alt="High-durability blue industrial hose with stainless steel fittings" width="600" height="450">
+                                </figure>
+                            </div>
+                            <div class="carousel__item" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                                <figure class="carousel__zoom">
+                                    <img src="hose2.png" alt="Yellow chemical-resistant flexible hose" width="600" height="450">
+                                </figure>
+                            </div>
+                            <div class="carousel__item" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                                <figure class="carousel__zoom">
+                                    <img src="hose3.png" alt="Metallic braided high-pressure hydraulic hose" width="600" height="450">
+                                </figure>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel__nav">
+                            <button class="carousel__btn" id="prev-btn" aria-label="Previous slide">←</button>
+                            <button class="carousel__btn" id="next-btn" aria-label="Next slide">→</button>
+                        </div>
+
+                        <div class="carousel__pagination" role="tablist">
+                            <button class="carousel__dot is-active" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+                            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+                            <button class="carousel__dot" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+                        </div>
+                    </div>
+
+                    <!-- Enhanced Thumbnails -->
+                    <div class="carousel__thumbs" role="tablist" aria-label="Product Gallery">
+                        <button class="carousel__thumb is-active" role="tab" aria-selected="true" data-index="0">
+                            <img src="hose1.png" alt="Thumbnail 1" width="70" height="70">
+                        </button>
+                        <button class="carousel__thumb" role="tab" aria-selected="false" data-index="1">
+                            <img src="hose2.png" alt="Thumbnail 2" width="70" height="70">
+                        </button>
+                        <button class="carousel__thumb" role="tab" aria-selected="false" data-index="2">
+                            <img src="hose3.png" alt="Thumbnail 3" width="70" height="70">
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features" aria-labelledby="features-heading">
+            <div class="container">
+                <div class="text-center mb-lg" data-reveal>
+                    <h2 id="features-heading" class="section-title">Versatile Applications</h2>
+                    <p class="text-muted">Precision-engineered for the most demanding environments on Earth.</p>
+                </div>
+                
+                <div class="features__grid">
+                    <article class="feature-card" data-reveal data-reveal-delay="100">
+                        <div class="feature-card__icon" aria-hidden="true">⚙️</div>
+                        <h3>Manufacturing</h3>
+                        <p>High-efficiency fluid transfer systems for robotic assembly lines and heavy-duty machinery.</p>
+                    </article>
+                    <article class="feature-card" data-reveal data-reveal-delay="200">
+                        <div class="feature-card__icon" aria-hidden="true">⚓</div>
+                        <h3>Marine & Offshore</h3>
+                        <p>Advanced corrosion-resistant materials engineered to withstand extreme saltwater conditions.</p>
+                    </article>
+                    <article class="feature-card" data-reveal data-reveal-delay="300">
+                        <div class="feature-card__icon" aria-hidden="true">⚡</div>
+                        <h3>Energy Sector</h3>
+                        <p>Mission-critical performance for oil, gas, and renewable energy infrastructure globally.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Specs -->
+        <section class="specs" id="specs" aria-labelledby="specs-heading">
+            <div class="container">
+                <div class="text-center mb-lg" data-reveal>
+                    <h2 id="specs-heading" class="section-title">Technical Specifications</h2>
+                </div>
+                
+                <div class="specs__wrapper" data-reveal>
+                    <table class="specs__table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Property</th>
+                                <th scope="col">Standard Range</th>
+                                <th scope="col">Premium Range</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Temperature Range</td>
+                                <td>-40°C to +120°C</td>
+                                <td>-60°C to +260°C</td>
+                            </tr>
+                            <tr>
+                                <td>Max Working Pressure</td>
+                                <td>3000 PSI</td>
+                                <td>10,000+ PSI</td>
+                            </tr>
+                            <tr>
+                                <td>Material Grade</td>
+                                <td>Industrial Polymer</td>
+                                <td>Braided Stainless Steel</td>
+                            </tr>
+                            <tr>
+                                <td>Compliance</td>
+                                <td>ISO 9001</td>
+                                <td>ASME / CE Certified</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq" aria-labelledby="faq-heading">
+            <div class="container">
+                <h2 id="faq-heading" class="section-title text-center" data-reveal>Frequently Asked Questions</h2>
+                <div class="accordion" data-reveal>
+                    <div class="accordion__item">
+                        <button class="accordion__header" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                            <span>What is the warranty period for Euroflex hoses?</span>
+                            <span class="accordion__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion__content" id="faq-a1" role="region" aria-labelledby="faq-q1">
+                            <div class="accordion__inner">
+                                <p>All Euroflex premium hoses come with a standard 24-month replacement warranty covering manufacturing defects under normal operating conditions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion__item">
+                        <button class="accordion__header" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                            <span>Can you provide custom lengths and fittings?</span>
+                            <span class="accordion__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="accordion__content" id="faq-a2" role="region" aria-labelledby="faq-q2">
+                            <div class="accordion__inner">
+                                <p>Yes, we specialize in bespoke assembly. Our engineering team can manufacture hoses to your exact length and fitting requirements, including custom pressure testing.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__logo">EUROFLEX</div>
+                    <p>Setting the gold standard in flexible industrial solutions for over 25 years.</p>
+                </div>
+                <nav class="footer__links" aria-label="Company Links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Engineering</a></li>
+                        <li><a href="#">Global Support</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__links">
+                    <h4>Contact Us</h4>
+                    <address style="font-style: normal; color: #ccc; font-size: var(--fs-sm);">
+                        <p>sales@euroflex.com</p>
+                        <p>+1 (800) 555-0123</p>
+                        <p>1221 Avenue of the Americas<br>New York, NY 10020</p>
+                    </address>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; <time id="current-year"></time> Euroflex Industrial Corp. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
